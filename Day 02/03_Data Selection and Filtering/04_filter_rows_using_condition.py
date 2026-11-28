@@ -7,6 +7,9 @@ For example:
 
 This is called Boolean Filtering.
 
+Syntax = df[(condition1) & (condition2)]
+         df[df["column"] > value]
+
 '''
 
 
