@@ -1,3 +1,9 @@
+'''The shape attribute is used to find the number of rows and columns in a DataFrame.
+
+The size attribute is used to find the total number of elements in a DataFrame.
+'''
+
+
 import pandas as pd
 
 data = {
