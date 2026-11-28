@@ -1,3 +1,16 @@
+''' In Pandas, filtering rows means selecting only those rows that satisfy a particular condition.
+
+For example:
+- Students who scored more than 80 marks.
+- Students whose age is above 20.
+- Students who belong to a particular category.
+
+This is called Boolean Filtering.
+
+'''
+
+
+
 import pandas as pd
 
 data = {
