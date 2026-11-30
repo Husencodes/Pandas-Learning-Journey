@@ -50,4 +50,3 @@ Husen
 
 ## Challenge
 Pandas Learning Journey – Day 02 of 7
-:::
