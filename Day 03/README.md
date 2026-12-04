@@ -40,7 +40,7 @@ On Day 03, I practiced two important Pandas concepts with 10 practical Python pr
 Learned how to manipulate existing data, update records, add new columns, perform calculations, and remove unnecessary data using Pandas.
 
 ## Challenge
-Pandas Learning Journey – Day 03 of 15
+Pandas Learning Journey – Day 03 of 07
 
 ## Author
 Husen
